@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:32:39.863Z",
+  "generatedAt": "2026-11-29T01:37:19.053Z",
   "sourceCount": 20,
   "failedSources": [
     "guardian-world",
@@ -11,6 +11,86 @@
     "guardian-economics"
   ],
   "items": [
+    {
+      "id": "01d6a18d87e3",
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publisherHome": "https://www.bbc.com/news/world/africa",
+      "sourceId": "bbc-africa",
+      "publishedAt": "2026-11-29T00:58:01.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+      "imageWidth": 240,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Africa",
+      "weight": 2
+    },
+    {
+      "id": "830848de27de",
+      "title": "Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit",
+      "summary": "Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit Saudi-led coalition forces spokesman have intercepted and destroyed two Houthi ballistic missiles fired toward Saudi Arabia’s Eastern Province, according to Colonel Turki…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-says-two-houthi-missiles-downed-over-eastern-province-yemen",
+      "publisher": "Middle East Eye",
+      "publisherHome": "https://www.middleeasteye.net/",
+      "sourceId": "middle-east-eye",
+      "publishedAt": "2026-11-29T00:12:50.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Security",
+      "categoryConfidence": "high",
+      "region": "Middle East",
+      "weight": 2
+    },
+    {
+      "id": "06249cee5e7f",
+      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "summary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publisherHome": "https://www.aljazeera.com",
+      "sourceId": "aljazeera",
+      "publishedAt": "2026-11-29T00:00:47.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Security",
+      "categoryConfidence": "high",
+      "region": "Middle East",
+      "weight": 2
+    },
+    {
+      "id": "68ea90b51339",
+      "title": "Why Spain's upcoming election matters to the world",
+      "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "publisher": "NPR",
+      "publisherHome": "https://www.npr.org/sections/world",
+      "sourceId": "npr-world",
+      "publishedAt": "2026-11-28T22:31:17.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Europe",
+      "weight": 2
+    },
+    {
+      "id": "2d07dfd234fa",
+      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+      "publisher": "NPR",
+      "publisherHome": "https://www.npr.org/sections/world",
+      "sourceId": "npr-world",
+      "publishedAt": "2026-11-28T22:24:42.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Asia-Pacific",
+      "weight": 2
+    },
     {
       "id": "4fe8e9e8e8cd",
       "title": "Through the Lens: Taiwan's democratic spectacle",
@@ -60,6 +140,22 @@
       "category": "Diplomacy",
       "categoryConfidence": "high",
       "region": "Asia-Pacific",
+      "weight": 2
+    },
+    {
+      "id": "2f59a0a180d3",
+      "title": "Polls close, vote counting begins in Algeria's local elections",
+      "summary": "Polling stations close nationwide at 8 pm local time after authorities extend voting by 1 hour",
+      "url": "https://www.aa.com.tr/en/politics/polls-close-vote-counting-begins-in-algerias-local-elections/4141695",
+      "publisher": "Anadolu Agency",
+      "publisherHome": "https://www.aa.com.tr/en",
+      "sourceId": "anadolu-politics",
+      "publishedAt": "2026-11-28T20:29:52.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Africa",
       "weight": 2
     },
     {
@@ -239,6 +335,22 @@
       "weight": 2
     },
     {
+      "id": "16ed8a9738d1",
+      "title": "Albania: Clashes erupt at anti-government protest in Tirana",
+      "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tear gas and water cannons against demonstrators.",
+      "url": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
+      "publisher": "Deutsche Welle",
+      "publisherHome": "https://www.dw.com/en",
+      "sourceId": "dw",
+      "publishedAt": "2026-11-28T16:34:00.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Europe",
+      "weight": 2
+    },
+    {
       "id": "4217fca237d0",
       "title": "Iranian army official: 'Enemy has neither the capability nor the desire to launch a ground war'",
       "summary": "Iranian army official: 'Enemy has neither the capability nor the desire to launch a ground war' The \"enemy has neither the capability nor the desire to launch a ground war against our forces,\" a senior Iranian army official has warned, referring to the US and…",
@@ -319,22 +431,6 @@
       "weight": 2
     },
     {
-      "id": "027e6296bb4f",
-      "title": "Albania police, protesters clash as thousands rally against the government",
-      "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publisherHome": "https://www.aljazeera.com",
-      "sourceId": "aljazeera",
-      "publishedAt": "2026-11-28T14:50:01.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Politics",
-      "categoryConfidence": "high",
-      "region": "Global",
-      "weight": 2
-    },
-    {
       "id": "b60093c72770",
       "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
       "summary": "Taipei Mayor Chiang Wan-an was re-elected on Saturday after a nail-biting race against China critic Puma Shen in local elections held across the island democracy.",
@@ -364,22 +460,6 @@
       "category": "Security",
       "categoryConfidence": "high",
       "region": "Middle East",
-      "weight": 2
-    },
-    {
-      "id": "5d060785a169",
-      "title": "Putin unveils new nuclear submarine",
-      "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publisherHome": "https://www.aljazeera.com",
-      "sourceId": "aljazeera",
-      "publishedAt": "2026-11-28T13:32:51.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Security",
-      "categoryConfidence": "high",
-      "region": "Eurasia",
       "weight": 2
     },
     {
@@ -428,22 +508,6 @@
       "category": "Politics",
       "categoryConfidence": "high",
       "region": "Eurasia",
-      "weight": 2
-    },
-    {
-      "id": "0ea4917f4b9f",
-      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-      "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publisherHome": "https://www.aljazeera.com",
-      "sourceId": "aljazeera",
-      "publishedAt": "2026-11-28T12:36:19.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Politics",
-      "categoryConfidence": "high",
-      "region": "Asia-Pacific",
       "weight": 2
     },
     {
@@ -504,7 +568,7 @@
       "publisherHome": "https://www.africanews.com/",
       "sourceId": "africanews",
       "publishedAt": "2026-11-28T11:42:31.000Z",
-      "image": "",
+      "image": "https://images.euronews.com/articles/stories/10/01/22/93/640x360_cmsv2_8c1c35a7-6a95-5407-bc9e-ec7fdb03a8c3-10012293.jpg?1795854485",
       "imageWidth": 0,
       "category": "Security",
       "categoryConfidence": "high",
@@ -557,6 +621,22 @@
       "category": "Security",
       "categoryConfidence": "medium",
       "region": "Middle East",
+      "weight": 2
+    },
+    {
+      "id": "4a9e1c3c5af3",
+      "title": "Taiwan awaits local election results as China watches",
+      "summary": "Taipei Mayor ​Chiang Wan-an ​is leading in the vote count in ​an ‌election ⁠against his opponent Puma ‌Shen, Taiwan media outlets ⁠reported on Saturday.",
+      "url": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
+      "publisher": "France 24",
+      "publisherHome": "https://www.france24.com/en",
+      "sourceId": "france24",
+      "publishedAt": "2026-11-28T10:49:21.000Z",
+      "image": "https://s.france24.com/media/display/ecc14cb8-eb18-11f1-99a7-f9cf020caef6/w:1024/p:16x9/2026-11-28T051224Z-1681141522-RC2RWOA8RD0E-RTRMADP-3-TAIWAN-ELECTION.jpg",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Asia-Pacific",
       "weight": 2
     },
     {
@@ -624,22 +704,6 @@
       "weight": 2
     },
     {
-      "id": "34756160be71",
-      "title": "Polling opens in Algeria's local elections",
-      "summary": "Over 24 million people set to cast their ballots, according to state media",
-      "url": "https://www.aa.com.tr/en/middle-east/polling-opens-in-algerias-local-elections/4141227",
-      "publisher": "Anadolu Agency",
-      "publisherHome": "https://www.aa.com.tr/en",
-      "sourceId": "anadolu-politics",
-      "publishedAt": "2026-11-28T08:32:52.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Politics",
-      "categoryConfidence": "high",
-      "region": "Africa",
-      "weight": 2
-    },
-    {
       "id": "ecb5df903f5b",
       "title": "Eight killed in Peruvian military helicopter crash",
       "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
@@ -686,6 +750,22 @@
       "category": "Politics",
       "categoryConfidence": "high",
       "region": "Europe",
+      "weight": 2
+    },
+    {
+      "id": "3713dd09ea9f",
+      "title": "Taiwan election: DPP gains ground but loses Taipei race",
+      "summary": "Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments. But it failed to win Taipei, where incumbent KMT Mayor Chiang Wan-an defeated challenger Puma Shen.",
+      "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
+      "publisher": "Deutsche Welle",
+      "publisherHome": "https://www.dw.com/en",
+      "sourceId": "dw",
+      "publishedAt": "2026-11-28T02:37:00.000Z",
+      "image": "",
+      "imageWidth": 0,
+      "category": "Politics",
+      "categoryConfidence": "high",
+      "region": "Asia-Pacific",
       "weight": 2
     },
     {
@@ -1057,22 +1137,6 @@
       "sourceId": "bbc-europe",
       "publishedAt": "2026-11-27T13:11:03.000Z",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/980a/live/67fb7f80-e910-11f1-8383-53f283141713.jpg",
-      "imageWidth": 240,
-      "category": "Politics",
-      "categoryConfidence": "high",
-      "region": "Europe",
-      "weight": 2
-    },
-    {
-      "id": "8480cf77be17",
-      "title": "Who to watch in Spain's election race",
-      "summary": "As Spaniards go to the polls on Sunday, these are the key political figures aiming to take power in Spain's next government.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "publisherHome": "https://www.bbc.com/news/world/europe",
-      "sourceId": "bbc-europe",
-      "publishedAt": "2026-11-27T12:48:32.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a730/live/cb263950-ea4c-11f1-b220-b9f21129b546.jpg",
       "imageWidth": 240,
       "category": "Politics",
       "categoryConfidence": "high",
@@ -1800,22 +1864,6 @@
       "weight": 3
     },
     {
-      "id": "2a509069196c",
-      "title": "US urges Netanyahu to honor Gaza peace plan commitments: Report",
-      "summary": "Envoy Jared Kushner presses caretaker Israeli premier to approve 6 immediate steps as opposition leader Gadi Eisenkot works to form new government",
-      "url": "https://www.aa.com.tr/en/middle-east/us-urges-netanyahu-to-honor-gaza-peace-plan-commitments-report/4137967",
-      "publisher": "Anadolu Agency",
-      "publisherHome": "https://www.aa.com.tr/en",
-      "sourceId": "anadolu-politics",
-      "publishedAt": "2026-11-25T19:33:35.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Diplomacy",
-      "categoryConfidence": "high",
-      "region": "Middle East",
-      "weight": 2
-    },
-    {
       "id": "3978695c8907",
       "title": "Why Trump’s newest tariffs could stick",
       "summary": "The Trump administration’s newly announced tariffs on more than a dozen countries are a departure from last year’s “Liberation Day” tariffs. The post Why Trump’s newest tariffs could stick appeared first on Atlantic Council .",
@@ -1912,22 +1960,6 @@
       "weight": 3
     },
     {
-      "id": "6d2337a3ff9e",
-      "title": "Libya publishes maritime delimitation agreement with Türkiye in official gazette",
-      "summary": "Formal approval procedures for Libya-Türkiye maritime deal completed, defining maritime boundaries in Mediterranean",
-      "url": "https://www.aa.com.tr/en/africa/libya-publishes-maritime-delimitation-agreement-with-turkiye-in-official-gazette/4137804",
-      "publisher": "Anadolu Agency",
-      "publisherHome": "https://www.aa.com.tr/en",
-      "sourceId": "anadolu-politics",
-      "publishedAt": "2026-11-25T16:45:35.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Diplomacy",
-      "categoryConfidence": "high",
-      "region": "Turkey",
-      "weight": 2
-    },
-    {
       "id": "995f160a95e8",
       "title": "What it will take for nuclear energy to take off across Europe",
       "summary": "Energy leaders discuss the public and private sector cooperation needed to propel nuclear energy development in Central and Eastern Europe. The post What it will take for nuclear energy to take off across Europe appeared first on Atlantic Council .",
@@ -1958,22 +1990,6 @@
       "categoryConfidence": "source",
       "region": "Americas",
       "weight": 3
-    },
-    {
-      "id": "d5c98e12765b",
-      "title": "€561 Billion and Still Not Enough: Germany's 2027 Budget Exposes a Coalition on the Brink",
-      "summary": "The budget for 2027 has reached new highs, and pension funds, defense spending and a weak economy are increasing the pressure. At the same time, tensions are mounting within the government.",
-      "url": "https://www.dw.com/en/€561-billion-and-still-not-enough-germany-s-2027-budget-exposes-a-coalition-on-the-brink/a-80052664?maca=en-rss-en-all-1573-rdf",
-      "publisher": "Deutsche Welle",
-      "publisherHome": "https://www.dw.com/en",
-      "sourceId": "dw",
-      "publishedAt": "2026-11-25T16:06:00.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Economy",
-      "categoryConfidence": "high",
-      "region": "Europe",
-      "weight": 2
     },
     {
       "id": "87f1d8c6a6dd",
@@ -2056,22 +2072,6 @@
       "weight": 3
     },
     {
-      "id": "dc6abba01479",
-      "title": "German firms eye Africa as global trade shocks hit traditional markets",
-      "summary": "German businesses are optimistic about Africa, but Berlin's cautious approach to risk is holding them back from cashing in on the opportunities that their competitors from countries like the UAE and Turkey are seizing.",
-      "url": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf",
-      "publisher": "Deutsche Welle",
-      "publisherHome": "https://www.dw.com/en",
-      "sourceId": "dw",
-      "publishedAt": "2026-11-25T14:38:00.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Economy",
-      "categoryConfidence": "high",
-      "region": "Europe",
-      "weight": 2
-    },
-    {
       "id": "9518562044f2",
       "title": "How Can Australia Secure Its Future?",
       "summary": "Rejecting fatalism and nostalgia, Australia’s foreign minister laid out a vision for how the country can navigate a rapidly changing world.",
@@ -2086,22 +2086,6 @@
       "categoryConfidence": "source",
       "region": "Asia-Pacific",
       "weight": 3
-    },
-    {
-      "id": "e82871161895",
-      "title": "Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.",
-      "summary": "Authorities have evacuated a 5-mile radius to prepare to dispose of thousands of pounds of lead azide. And, after a nearly two-year legal battle, Kilmar Abrego Garcia's has voluntarily left the U.S.",
-      "url": "https://www.npr.org/2026/11/25/g-s1-155493/up-first-newsletter-iowa-detonation-kilmar-abrego-garcia-nvidia-jensen-huang",
-      "publisher": "NPR",
-      "publisherHome": "https://www.npr.org/sections/world",
-      "sourceId": "npr-world",
-      "publishedAt": "2026-11-25T12:18:09.000Z",
-      "image": "",
-      "imageWidth": 0,
-      "category": "Security",
-      "categoryConfidence": "high",
-      "region": "Global",
-      "weight": 2
     },
     {
       "id": "89032c5467f9",
