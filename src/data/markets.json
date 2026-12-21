@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:48:29.000Z",
+  "updatedAt": "2026-12-21T01:40:08.000Z",
   "quotes": [
     {
       "id": "spx",
@@ -56,10 +56,10 @@
       "label": "N225",
       "symbol": "^N225",
       "decimals": 2,
-      "price": 60482.35,
-      "change": 716.3499999999985,
-      "percent": 1.198591172238394,
-      "updatedAt": "2026-12-18T06:45:03.000Z"
+      "price": 60977.7,
+      "change": 495.34999999999854,
+      "percent": 0.8189992617681002,
+      "updatedAt": "2026-12-21T01:25:05.000Z"
     },
     {
       "id": "bist",
@@ -76,20 +76,20 @@
       "label": "HANG SENG",
       "symbol": "^HSI",
       "decimals": 2,
-      "price": 22006.64,
-      "change": 133.9399999999987,
-      "percent": 0.6123615282978265,
-      "updatedAt": "2026-12-18T08:09:08.000Z"
+      "price": 22037.53,
+      "change": 30.889999999999418,
+      "percent": 0.140366725679156,
+      "updatedAt": "2026-12-21T01:25:08.000Z"
     },
     {
       "id": "kospi",
       "label": "KOSPI",
       "symbol": "^KS11",
       "decimals": 2,
-      "price": 5150.48,
-      "change": -3.180000000000291,
-      "percent": -0.06170372123889219,
-      "updatedAt": "2026-12-18T11:05:40.000Z"
+      "price": 5185.53,
+      "change": 35.05000000000018,
+      "percent": 0.680519097249192,
+      "updatedAt": "2026-12-21T01:20:00.000Z"
     },
     {
       "id": "shanghai",
@@ -106,70 +106,70 @@
       "label": "BRENT",
       "symbol": "BZ=F",
       "decimals": 2,
-      "price": 87.8,
-      "change": 0,
-      "percent": 0,
-      "updatedAt": "2026-12-18T21:59:30.000Z"
+      "price": 88.06,
+      "change": 0.2600000000000051,
+      "percent": 0.29612756264237483,
+      "updatedAt": "2026-12-21T01:29:39.000Z"
     },
     {
       "id": "gold",
       "label": "GOLD",
       "symbol": "GC=F",
       "decimals": 2,
-      "price": 3677.9,
-      "change": 0,
-      "percent": 0,
-      "updatedAt": "2026-12-18T21:59:56.000Z"
+      "price": 3689.1,
+      "change": 11.199999999999818,
+      "percent": 0.304521602001137,
+      "updatedAt": "2026-12-21T01:30:04.000Z"
     },
     {
       "id": "wti",
       "label": "WTI",
       "symbol": "CL=F",
       "decimals": 2,
-      "price": 80.69,
-      "change": 0,
-      "percent": 0,
-      "updatedAt": "2026-12-18T21:59:53.000Z"
+      "price": 81.01,
+      "change": 0.3200000000000074,
+      "percent": 0.39657950179701007,
+      "updatedAt": "2026-12-21T01:29:55.000Z"
     },
     {
       "id": "copper",
       "label": "COPPER",
       "symbol": "HG=F",
       "decimals": 2,
-      "price": 5.45,
-      "change": 0,
-      "percent": 0,
-      "updatedAt": "2026-12-18T21:59:45.000Z"
+      "price": 5.497,
+      "change": 0.04699999999999971,
+      "percent": 0.862385321100912,
+      "updatedAt": "2026-12-21T01:30:04.000Z"
     },
     {
       "id": "usdtry",
       "label": "USD/TRY",
       "symbol": "USDTRY=X",
       "decimals": 2,
-      "price": 51.3662,
-      "change": 0.005200000000002092,
-      "percent": 0.010124413465473983,
-      "updatedAt": "2026-12-20T22:48:29.000Z"
+      "price": 51.4292,
+      "change": 0.06419999999999959,
+      "percent": 0.12498783218144571,
+      "updatedAt": "2026-12-21T01:40:08.000Z"
     },
     {
       "id": "eurusd",
       "label": "EUR/USD",
       "symbol": "EURUSD=X",
       "decimals": 4,
-      "price": 1.0675,
-      "change": -0.005600000000000049,
-      "percent": -0.5218525766471018,
-      "updatedAt": "2026-12-20T22:48:08.000Z"
+      "price": 1.0692,
+      "change": 0.0020999999999999908,
+      "percent": 0.19679505201012004,
+      "updatedAt": "2026-12-21T01:39:12.000Z"
     },
     {
       "id": "usdjpy",
       "label": "USD/JPY",
       "symbol": "JPY=X",
       "decimals": 2,
-      "price": 161.708,
-      "change": 0.2529999999999859,
-      "percent": 0.15670000929050565,
-      "updatedAt": "2026-12-20T22:48:20.000Z"
+      "price": 161.625,
+      "change": -0.15399999999999636,
+      "percent": -0.09519158852508444,
+      "updatedAt": "2026-12-21T01:40:08.000Z"
     },
     {
       "id": "us10y",
