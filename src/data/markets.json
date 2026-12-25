@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:40:02.000Z",
+  "updatedAt": "2026-12-25T20:50:55.000Z",
   "quotes": [
     {
       "id": "spx",
@@ -146,10 +146,10 @@
       "label": "USD/TRY",
       "symbol": "USDTRY=X",
       "decimals": 2,
-      "price": 51.611,
-      "change": 0.0018999999999991246,
-      "percent": 0.0036815212820977784,
-      "updatedAt": "2026-12-25T15:40:02.000Z"
+      "price": 51.6091,
+      "change": 0,
+      "percent": 0,
+      "updatedAt": "2026-12-25T20:50:55.000Z"
     },
     {
       "id": "eurusd",
