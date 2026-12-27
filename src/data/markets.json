@@ -67,8 +67,8 @@
       "symbol": "XU100.IS",
       "decimals": 2,
       "price": 11073.51,
-      "change": -20.889999999999418,
-      "percent": -0.18829319296220995,
+      "change": -20.93000000000029,
+      "percent": -0.18865305504379032,
       "updatedAt": "2026-12-25T15:10:11.000Z"
     },
     {
@@ -116,9 +116,9 @@
       "label": "GOLD",
       "symbol": "GC=F",
       "decimals": 2,
-      "price": 3646.7,
-      "change": 0,
-      "percent": 0,
+      "price": 3651.5,
+      "change": 4.800000000000182,
+      "percent": 0.13162585351139885,
       "updatedAt": "2026-12-24T18:44:57.000Z"
     },
     {
@@ -136,9 +136,9 @@
       "label": "COPPER",
       "symbol": "HG=F",
       "decimals": 2,
-      "price": 5.5135,
-      "change": 0,
-      "percent": 0,
+      "price": 5.5125,
+      "change": -0.0009999999999994458,
+      "percent": -0.01813729935611582,
       "updatedAt": "2026-12-24T18:44:55.000Z"
     },
     {
