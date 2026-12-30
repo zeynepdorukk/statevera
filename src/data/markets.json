@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:30:15.000Z",
+  "updatedAt": "2026-12-30T07:00:20.000Z",
   "quotes": [
     {
       "id": "spx",
@@ -27,8 +27,8 @@
       "symbol": "^DJI",
       "decimals": 2,
       "price": 50455.94,
-      "change": -25.979999999995925,
-      "percent": -0.05146396967467943,
+      "change": -25.959999999999127,
+      "percent": -0.05142437190359144,
       "updatedAt": "2026-12-29T21:37:02.000Z"
     },
     {
@@ -56,10 +56,10 @@
       "label": "N225",
       "symbol": "^N225",
       "decimals": 2,
-      "price": 60607.62,
-      "change": -148.18999999999505,
-      "percent": -0.2439108292688305,
-      "updatedAt": "2026-12-30T00:15:15.000Z"
+      "price": 61060.46,
+      "change": 304.65000000000146,
+      "percent": 0.5014335254521362,
+      "updatedAt": "2026-12-30T06:45:03.000Z"
     },
     {
       "id": "bist",
@@ -67,8 +67,8 @@
       "symbol": "XU100.IS",
       "decimals": 2,
       "price": 11475.92,
-      "change": 432.5799999999999,
-      "percent": 3.9171120331349023,
+      "change": 0,
+      "percent": 0,
       "updatedAt": "2026-12-29T15:10:10.000Z"
     },
     {
@@ -76,100 +76,100 @@
       "label": "HANG SENG",
       "symbol": "^HSI",
       "decimals": 2,
-      "price": 22496.09,
-      "change": 112.54000000000087,
-      "percent": 0.5027799433065839,
-      "updatedAt": "2026-12-29T08:08:28.000Z"
+      "price": 22709.33,
+      "change": 325.7300000000032,
+      "percent": 1.4552172126020981,
+      "updatedAt": "2026-12-30T06:45:18.000Z"
     },
     {
       "id": "kospi",
       "label": "KOSPI",
       "symbol": "^KS11",
       "decimals": 2,
-      "price": 5159.03,
-      "change": -79.40999999999985,
-      "percent": -1.515909316514074,
-      "updatedAt": "2026-12-30T00:10:10.000Z"
+      "price": 5177.8,
+      "change": -60.63999999999942,
+      "percent": -1.157596536373413,
+      "updatedAt": "2026-12-30T06:30:40.000Z"
     },
     {
       "id": "shanghai",
       "label": "SHANGHAI",
       "symbol": "000001.SS",
       "decimals": 2,
-      "price": 3562.5017,
-      "change": 8.83199999999988,
-      "percent": 0.24853182050092837,
-      "updatedAt": "2026-12-29T07:00:24.000Z"
+      "price": 3587.095,
+      "change": 33.42499999999973,
+      "percent": 0.9405769247003725,
+      "updatedAt": "2026-12-30T06:45:15.000Z"
     },
     {
       "id": "brent",
       "label": "BRENT",
       "symbol": "BZ=F",
       "decimals": 2,
-      "price": 86.85,
-      "change": -0.3300000000000125,
-      "percent": -0.3785271851342194,
-      "updatedAt": "2026-12-30T00:16:36.000Z"
+      "price": 86.23,
+      "change": -0.9500000000000028,
+      "percent": -1.089699472356048,
+      "updatedAt": "2026-12-30T06:49:01.000Z"
     },
     {
       "id": "gold",
       "label": "GOLD",
       "symbol": "GC=F",
       "decimals": 2,
-      "price": 3555,
-      "change": -9.199999999999818,
-      "percent": -0.25812243981818694,
-      "updatedAt": "2026-12-30T00:20:03.000Z"
+      "price": 3577.5,
+      "change": 13.300000000000182,
+      "percent": 0.37315526625891315,
+      "updatedAt": "2026-12-30T06:50:20.000Z"
     },
     {
       "id": "wti",
       "label": "WTI",
       "symbol": "CL=F",
       "decimals": 2,
-      "price": 78.62,
-      "change": -0.3100000000000023,
-      "percent": -0.3927530723425849,
-      "updatedAt": "2026-12-30T00:20:11.000Z"
+      "price": 78.1,
+      "change": -0.8300000000000125,
+      "percent": -1.0515646775624128,
+      "updatedAt": "2026-12-30T06:50:07.000Z"
     },
     {
       "id": "copper",
       "label": "COPPER",
       "symbol": "HG=F",
       "decimals": 2,
-      "price": 5.428,
-      "change": -0.007500000000000284,
-      "percent": -0.13798178640419986,
-      "updatedAt": "2026-12-30T00:20:03.000Z"
+      "price": 5.4945,
+      "change": 0.05900000000000016,
+      "percent": 1.085456719713001,
+      "updatedAt": "2026-12-30T06:50:20.000Z"
     },
     {
       "id": "usdtry",
       "label": "USD/TRY",
       "symbol": "USDTRY=X",
       "decimals": 2,
-      "price": 51.6939,
-      "change": 0.006500000000002615,
-      "percent": 0.012575598695238329,
-      "updatedAt": "2026-12-30T00:30:15.000Z"
+      "price": 51.6981,
+      "change": 0.010699999999999932,
+      "percent": 0.020701370159845404,
+      "updatedAt": "2026-12-30T07:00:20.000Z"
     },
     {
       "id": "eurusd",
       "label": "EUR/USD",
       "symbol": "EURUSD=X",
       "decimals": 4,
-      "price": 1.0629,
-      "change": -0.00009999999999998899,
-      "percent": -0.009407337723423236,
-      "updatedAt": "2026-12-30T00:29:43.000Z"
+      "price": 1.0625,
+      "change": -0.0004999999999999449,
+      "percent": -0.04703668861711618,
+      "updatedAt": "2026-12-30T06:59:46.000Z"
     },
     {
       "id": "usdjpy",
       "label": "USD/JPY",
       "symbol": "JPY=X",
       "decimals": 2,
-      "price": 162.765,
-      "change": 0.08099999999998886,
-      "percent": 0.04978977649921864,
-      "updatedAt": "2026-12-30T00:30:07.000Z"
+      "price": 162.455,
+      "change": -0.228999999999985,
+      "percent": -0.14076368911508508,
+      "updatedAt": "2026-12-30T07:00:19.000Z"
     },
     {
       "id": "us10y",
